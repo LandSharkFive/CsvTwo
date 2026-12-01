@@ -1,0 +1,11 @@
+Found Student ID 2
+Deleted 1 Student rows with ID 3.
+Reloaded 3 Student(s) from Students.csv:
+[1] Bob Sneedly (407) 555-0101
+[2] Jane Doe (407) 555-0102
+[4] Susan Bogger (814) 123-3174
+Found Car ID 3
+Deleted 1 Car with ID 2.
+[1] Civic Green 24500 15500.00
+[3] Dodge Yellow 2700 18300.00
+Saved 2 Cars.
